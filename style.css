@@ -1,0 +1,48 @@
+
+        .product {
+            border: 2px black solid;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #fdfcfc;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        h2 {
+            color: rgb(56, 49, 8);
+            margin: 0px;
+            padding: 0px;
+        }
+
+        p {
+            color: rgb(43, 29, 13);
+            font-weight: bold;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #3d2b1f;
+            padding: 30px;
+        }
+
+        section {
+            background-color: #c2a37f;
+            padding: 40px;
+        }
+
+        body {
+            background-color: rgba(146, 100, 15, 0.467);
+            text-align: center;
+        }
+
+        footer {
+            background-color: #3d2b1f;
+            color: #f3f1ee;
+            padding: 10px;
+        }
+        .menu{color: #382409;}
+        .pfooter{color: antiquewhite;}
+    
